@@ -1,0 +1,49 @@
+{
+  "abi": [
+    { "inputs": [
+        { "internalType": "string", "name": "name_", "type": "string" },
+        { "internalType": "string", "name": "symbol_", "type": "string" },
+        { "internalType": "string", "name": "baseTokenURI_", "type": "string" }
+      ], "stateMutability": "nonpayable", "type": "constructor" },
+    { "anonymous": false, "inputs": [
+        { "indexed": true, "internalType": "address", "name": "from", "type": "address" },
+        { "indexed": true, "internalType": "address", "name": "to", "type": "address" },
+        { "indexed": true, "internalType": "uint256", "name": "tokenId", "type": "uint256" }
+      ], "name": "Transfer", "type": "event" },
+    { "inputs": [ { "internalType": "address", "name": "owner", "type": "address" } ],
+      "name": "balanceOf", "outputs": [ { "internalType": "uint256", "name": "", "type": "uint256" } ], "stateMutability": "view", "type": "function" },
+    { "inputs": [ { "internalType": "address", "name": "owner", "type": "address" }, { "internalType": "uint256", "name": "index", "type": "uint256" } ],
+      "name": "tokenOfOwnerByIndex", "outputs": [ { "internalType": "uint256", "name": "", "type": "uint256" } ], "stateMutability": "view", "type": "function" },
+    { "inputs": [ { "internalType": "uint256", "name": "tokenId", "type": "uint256" } ],
+      "name": "ownerOf", "outputs": [ { "internalType": "address", "name": "", "type": "address" } ], "stateMutability": "view", "type": "function" },
+    { "inputs": [
+        { "internalType": "address", "name": "to", "type": "address" },
+        { "internalType": "uint256", "name": "tokenId", "type": "uint256" },
+        { "internalType": "bytes", "name": "rarity", "type": "bytes" },
+        { "internalType": "bytes", "name": "level", "type": "bytes" },
+        { "internalType": "bytes", "name": "category", "type": "bytes" }
+      ], "name": "mintEncryptedExternal", "outputs": [], "stateMutability": "nonpayable", "type": "function" },
+    { "inputs": [
+        { "internalType": "uint256", "name": "tokenId", "type": "uint256" }
+      ], "name": "getAttributesEncrypted", "outputs": [
+        { "internalType": "bytes", "name": "rarity", "type": "bytes" },
+        { "internalType": "bytes", "name": "level", "type": "bytes" },
+        { "internalType": "bytes", "name": "category", "type": "bytes" }
+      ], "stateMutability": "view", "type": "function" },
+    { "inputs": [ { "internalType": "uint256", "name": "tokenId", "type": "uint256" } ],
+      "name": "requestRevealRarity", "outputs": [ { "internalType": "uint256", "name": "requestId", "type": "uint256" } ], "stateMutability": "nonpayable", "type": "function" },
+    { "inputs": [ { "internalType": "uint256", "name": "tokenId", "type": "uint256" } ],
+      "name": "requestRevealLevel", "outputs": [ { "internalType": "uint256", "name": "requestId", "type": "uint256" } ], "stateMutability": "nonpayable", "type": "function" },
+    { "inputs": [ { "internalType": "uint256", "name": "tokenId", "type": "uint256" } ],
+      "name": "requestRevealCategory", "outputs": [ { "internalType": "uint256", "name": "requestId", "type": "uint256" } ], "stateMutability": "nonpayable", "type": "function" },
+    { "inputs": [ { "internalType": "uint256", "name": "tokenId", "type": "uint256" } ],
+      "name": "getLatestAttributesReveal", "outputs": [
+        { "internalType": "uint64", "name": "rarity", "type": "uint64" },
+        { "internalType": "uint64", "name": "level", "type": "uint64" },
+        { "internalType": "uint64", "name": "category", "type": "uint64" },
+        { "internalType": "uint256", "name": "timestamp", "type": "uint256" }
+      ], "stateMutability": "view", "type": "function" }
+  ]
+}
+
+
